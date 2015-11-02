@@ -1,4 +1,4 @@
-Welcome to the angularjs-foundation-boilerplate wiki!
+###Welcome to the angularjs-foundation-boilerplate wiki!
 
 Below is a list of wiki pages to check out:
 
